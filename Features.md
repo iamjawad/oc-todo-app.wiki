@@ -1,0 +1,1 @@
+All CRUD operations can be performed on this app.
