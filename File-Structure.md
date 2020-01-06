@@ -21,3 +21,6 @@ File structure of the project.
     `├── ControllerSpec.js`\
     `└── SpecRunner.html`
 
+
+## Modules
+![Modules](https://i.imgur.com/1ScmT98.png)
