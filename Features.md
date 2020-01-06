@@ -20,3 +20,24 @@ To delete a todo just click on the cross icon to the right-end of the item.
 ![delete](https://i.imgur.com/uGHaRvX.gif)
 
 ***
+
+## Mark a todo complete
+To mark a todo complete, click on the empty space just before start of the todo.
+
+![mark complete](https://i.imgur.com/a5HYG4m.gif)
+
+
+***
+
+## Mark All Complete
+To mark all todos complete, click on the arrow on the left side of the input box.
+
+![Mark all complete](https://i.imgur.com/Nx2qW8D.gif)
+
+
+***
+
+## Filter or Completed Todos
+You can filter todos by their status. Clicking on the active will only show uncompleted while clicking on the completed will only show the completed todos. If your are sure, you can clear all completed todos by click the clear completed.
+
+![Filter, clear](https://i.imgur.com/dCFnOHa.gif)
