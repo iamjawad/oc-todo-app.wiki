@@ -9,8 +9,21 @@ By performing performance audit of todolistme.net we got interesting insights ab
 ### Test Environment 
 
 ![test environment](https://i.imgur.com/b4n7yly.png)
+
+
 ***
 
+### Analysis
+According to the performance analysis there are several areas where issues regarding performance
+* exist.
+* Eliminate render-blocking resources
+* Minify JavaScript
+* Ensure text remains visible during webfont load
+* Minimize main-thread work 7.0 s
+* Serve static assets with an efficient cache policy 40 resources found
+* Reduce JavaScript execution time 3.5 s
+
+***
 
 ### Our Todo App
 White the performance score for our todo app is 100 which is great.
