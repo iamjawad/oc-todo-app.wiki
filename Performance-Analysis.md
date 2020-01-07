@@ -23,6 +23,7 @@ The site is over all functional and does the job. But there are issues as follow
 
 ### Loading Timeline
 ![Load](https://i.imgur.com/gTpRJWi.png)
+![loaded](https://i.imgur.com/NFF28cg.png)
 
 ***
 
@@ -74,6 +75,7 @@ White the performance score for our todo app is 100 which is great.
 
 ### Loading Timeline
 ![Load](https://i.imgur.com/8BAMQ3W.png)
+![loaded](https://i.imgur.com/rtaA4Ir.png)
 
 ***
 
