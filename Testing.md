@@ -2,7 +2,7 @@ All tests performed using [Jasmine](https://jasmine.github.io/2.0/introduction).
 
 Tests are writen in project directory test/ControllerSpec.js
 
-Open test/SpecRunner.html to find out if tests are passed or failed.
+Open test/SpecRunner.html in browser to find out if tests are passed or failed.
 
 ### Syntax
 
